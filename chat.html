@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/chat.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+</head>
+<body class="chat-body">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span> Nexus AI</a>
+      <button class="new-chat-btn" id="newChatBtn">＋ New chat</button>
+    </div>
+    <div class="conv-list" id="convList"></div>
+    <div class="sidebar-bottom">
+      <button class="settings-btn" id="settingsBtn">
+        <span>⚙️</span> Settings
+      </button>
+    </div>
+  </aside>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+
+  <main class="chat-main">
+    <header class="chat-header">
+      <button class="hamburger" id="sidebarToggle" aria-label="Toggle sidebar">☰</button>
+      <select id="modelSelect" class="model-select" title="Model"></select>
+      <span class="conn-dot" id="connDot" title="API status"></span>
+    </header>
+
+    <div class="messages" id="messages">
+      <div class="welcome" id="welcome">
+        <div class="welcome-mark">✦</div>
+        <h1>How can I help you today?</h1>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Explain what a large language model is in simple terms.">Explain LLMs simply</button>
+          <button class="suggestion" data-prompt="Write a Python function that checks if a string is a palindrome.">Write Python code</button>
+          <button class="suggestion" data-prompt="Brainstorm 5 names for an indie coffee shop.">Brainstorm ideas</button>
+          <button class="suggestion" data-prompt="Draft a friendly email asking my team for a project status update.">Draft an email</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="composer-wrap">
+      <div class="composer">
+        <textarea id="input" rows="1" placeholder="Message Nexus AI…"></textarea>
+        <button class="send-btn" id="sendBtn" aria-label="Send">↑</button>
+      </div>
+      <p class="disclaimer" id="disclaimer">Nexus Chat can make mistakes. Verify important information.</p>
+    </div>
+  </main>
+
+  <div class="modal-scrim" id="modalScrim" hidden>
+    <div class="modal" role="dialog" aria-modal="true">
+      <h2>Settings</h2>
+      <p class="modal-sub">Connect any OpenAI-compatible API. Credentials stay in your browser's local storage.</p>
+      <label>
+        Base URL
+        <input id="baseUrl" type="text" placeholder="https://api.openai.com" spellcheck="false" />
+      </label>
+      <label>
+        API Key
+        <input id="apiKey" type="password" placeholder="sk-…" spellcheck="false" autocomplete="off" />
+      </label>
+      <label>
+        Model
+        <input id="model" type="text" placeholder="gpt-4o-mini" spellcheck="false" />
+      </label>
+      <label class="checkbox">
+        <input id="streamToggle" type="checkbox" checked /> Stream responses
+      </label>
+      <p class="modal-note" id="settingsNote"></p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="clearAllBtn">Delete all chats</button>
+        <div class="spacer"></div>
+        <button class="btn btn-outline" id="cancelBtn">Cancel</button>
+        <button class="btn btn-primary" id="saveBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>

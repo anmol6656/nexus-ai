@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus AI — Intelligence for everyone</title>
+  <meta name="description" content="Nexus AI builds frontier AI models and products. Chat with Nexus, our flagship assistant." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Söhne&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">✦</span> Nexus AI
+      </a>
+      <ul class="nav-links">
+        <li><a href="#research">Research</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#safety">Safety</a></li>
+        <li><a href="#company">Company</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="chat.html">Log in</a>
+        <a class="btn btn-primary" href="chat.html">Try Nexus Chat</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#research">Research</a>
+      <a href="#products">Products</a>
+      <a href="#safety">Safety</a>
+      <a href="#company">Company</a>
+      <a class="btn btn-primary" href="chat.html">Try Nexus Chat</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Introducing Nexus-4</p>
+        <h1>AI for everyone.<br /><span class="grad">Built safely, deployed everywhere.</span></h1>
+        <p class="hero-sub">
+          Nexus AI is an AI research and deployment company. Our mission is to ensure that
+          artificial general intelligence benefits all of humanity.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="chat.html">Start chatting →</a>
+          <a class="btn btn-outline btn-lg" href="#research">Read our research</a>
+        </div>
+        <div class="hero-orb" aria-hidden="true"><div class="orb"></div></div>
+      </div>
+    </section>
+
+    <section class="logos">
+      <div class="container logos-row">
+        <span>Trusted by teams at</span>
+        <strong>ACME</strong><strong>NORTHWIND</strong><strong>GLOBEX</strong><strong>INITECH</strong><strong>UMBRELLA</strong>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Products</p>
+          <h2>One platform, many capabilities</h2>
+        </div>
+        <div class="card-grid">
+          <a class="card" href="chat.html">
+            <div class="card-icon">💬</div>
+            <h3>Nexus Chat</h3>
+            <p>A conversational assistant that can write, brainstorm, explain, and code with you in real time.</p>
+            <span class="card-link">Try it free →</span>
+          </a>
+          <a class="card" href="#api">
+            <div class="card-icon">⚡</div>
+            <h3>Nexus API</h3>
+            <p>OpenAI-compatible endpoints so you can ship AI features with the tools you already use.</p>
+            <span class="card-link">Explore the API →</span>
+          </a>
+          <a class="card" href="#research">
+            <div class="card-icon">🧠</div>
+            <h3>Nexus-4 Models</h3>
+            <p>Frontier multimodal models with state-of-the-art reasoning, vision, and long-context understanding.</p>
+            <span class="card-link">See benchmarks →</span>
+          </a>
+          <a class="card" href="#safety">
+            <div class="card-icon">🛡️</div>
+            <h3>Nexus Safety</h3>
+            <p>Alignment research, red-teaming, and layered safeguards baked into every deployment.</p>
+            <span class="card-link">Our approach →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="research">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Research</p>
+          <h2>Frontier safety, real deployments</h2>
+          <p>
+            We publish what we learn. From scaling laws to constitutional fine-tuning to
+            interpretable agents, our research moves the field forward in the open.
+          </p>
+          <a class="btn btn-outline" href="#">Browse publications</a>
+        </div>
+        <ul class="research-list">
+          <li><span class="tag">Paper</span> Reasoning beyond chain-of-thought with verifier ensembles</li>
+          <li><span class="tag">Paper</span> Long-context retrieval with hierarchical memory</li>
+          <li><span class="tag">Blog</span> Streaming tool use in production agents</li>
+          <li><span class="tag">Blog</span> Evaluating multimodal assistants safely</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="safety">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Safety</p>
+          <h2>Deploying with care</h2>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><h3>99.95%</h3><p>API uptime over the last 12 months</p></div>
+          <div class="stat"><h3>180+</h3><p>Countries with enterprise availability</p></div>
+          <div class="stat"><h3>10k+</h3><p>Teams building on the platform</p></div>
+          <div class="stat"><h3>24/7</h3><p>Trust &amp; safety response coverage</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="api">
+      <div class="container cta-inner">
+        <h2>Start building in minutes</h2>
+        <p>Point the chat app at any OpenAI-compatible endpoint — local, hosted, or ours.</p>
+        <div class="code-window">
+          <div class="code-bar"><span></span><span></span><span></span><em>POST /v1/chat/completions</em></div>
+          <pre><code>{
+  "model": "nexus-4",
+  "stream": true,
+  "messages": [
+    { "role": "user", "content": "Hello, Nexus!" }
+  ]
+}</code></pre>
+        </div>
+        <a class="btn btn-primary btn-lg" href="chat.html">Open Nexus Chat →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="company">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand"><span class="brand-mark">✦</span> Nexus AI</span>
+        <p>Our mission is to ensure that artificial general intelligence benefits all of humanity.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <a href="chat.html">Nexus Chat</a>
+        <a href="#api">Nexus API</a>
+        <a href="#products">Nexus-4</a>
+      </div>
+      <div>
+        <h4>Research</h4>
+        <a href="#research">Publications</a>
+        <a href="#safety">Safety</a>
+        <a href="#">Careers</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#company">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Charter</a>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 Nexus AI</span>
+      <span>Terms · Privacy · Cookies</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
